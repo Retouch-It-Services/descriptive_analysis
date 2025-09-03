@@ -1,0 +1,25 @@
+In titanic dataset we choose the relevent variables such as:
+Age → contains passenger ages
+
+Sex → contains gender (male / female)
+"Age" and "Sex"
+
+
+then using pandas we select relevent coloumns as:
+
+# Selecting only Age and Sex columns
+titanic[['Age', 'Sex']]
+
+for plotting the histogram:
+
+import matplotlib.pyplot as plt
+
+plt.hist(titanic_males.dropna(), bins=20, alpha=0.5, label='Male')
+plt.hist(titanic_females.dropna(), bins=20, alpha=0.5, label='Female')
+
+plt.xlabel('Age')
+plt.ylabel('Number of Passengers')
+plt.title('Age Distribution of Titanic Passengers by Gender')
+plt.legend()
+plt.show()
+
